@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-primary text-white font-dm transition-colors duration-300;
+  }
+
+  .light body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .section-wrapper {
+    @apply max-w-6xl mx-auto px-6 py-20;
+  }
+
+  .teal-text {
+    @apply text-teal;
+  }
+
+  .section-tag {
+    @apply text-xs font-semibold tracking-widest uppercase text-teal mb-3 block;
+  }
+
+  .section-title {
+    @apply font-syne font-bold text-3xl md:text-4xl text-white dark:text-white mb-4;
+  }
+
+  .card-base {
+    @apply bg-card border border-white/5 rounded-2xl p-6 hover:border-teal/30 transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-teal text-primary font-syne font-bold px-6 py-3 rounded-lg hover:bg-tealDark transition-all duration-200 flex items-center gap-2;
+  }
+
+  .btn-outline {
+    @apply border border-teal text-teal font-syne font-bold px-6 py-3 rounded-lg hover:bg-teal hover:text-primary transition-all duration-200 flex items-center gap-2;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0f1e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2dd4bf;
+  border-radius: 2px;
+}
+
+.light {
+  background-color: #f8fafc;
+  color: #0a0f1e;
+}
